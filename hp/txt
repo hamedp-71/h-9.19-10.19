@@ -1,0 +1,637 @@
+mixed-port: 7890
+ipv6: true
+allow-lan: true
+mode: rule
+log-level: warning
+disable-keep-alive: false
+keep-alive-idle: 30
+keep-alive-interval: 30
+unified-delay: false
+geo-auto-update: true
+geo-update-interval: 168
+external-controller: '127.0.0.1:9090'
+external-ui-url: 'https://github.com/MetaCubeX/metacubexd/archive/refs/heads/gh-pages.zip'
+external-ui: ui
+external-controller-cors:
+  allow-origins: ['*']
+  allow-private-network: true
+profile:
+  store-selected: true
+  store-fake-ip: true
+hosts: {}
+dns:
+  enable: true
+  listen: 0.0.0.0:1053
+  ipv6: true
+  respect-rules: true
+  use-hosts: true
+  use-system-hosts: false
+  nameserver:
+    - '8.8.8.8'
+    - '2001:4860:4860::8888'
+    - '8.8.4.4'
+    - '2001:4860:4860::8844'
+    - '1.1.1.1'
+    - '2606:4700:4700::1111'
+    - '9.9.9.9'
+    - '2620:fe::fe'
+  proxy-server-nameserver:
+    - '8.8.8.8'
+    - '2001:4860:4860::8888'
+    - '8.8.4.4'
+    - '2001:4860:4860::8844'
+    - '1.1.1.1'
+    - '2606:4700:4700::1111'
+    - '9.9.9.9'
+    - '2620:fe::fe'
+tun:
+  enable: true
+  stack: mixed
+  auto-route: true
+  strict-route: true
+  auto-detect-interface: true
+  dns-hijack:
+    - 'any:53'
+  mtu: 1280
+
+sniffer:
+  enable: true
+  force-dns-mapping: true
+  parse-pure-ip: true
+  override-destination: false
+  sniff:
+    HTTP:
+      ports: [80, 8080, 8880, 2052, 2082, 2086, 2095]
+    TLS:
+      ports: [443, 8443, 2053, 2083, 2087, 2096]
+
+proxies:
+  - name: "hamedvpns-13-ipv4"
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    uuid: 24c51cc2-7613-4f48-a961-0ec39a6132c0
+    udp: true
+    tls: true
+    network: xhttp
+    servername: rss.worldoftanks.asia
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: rss.worldoftanks.asia
+      mode: auto
+
+  - name: "hamedvpns-14-ipv4"
+    type: vless
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    uuid: 24c51cc2-7613-4f48-a961-0ec39a6132c0
+    udp: true
+    tls: true
+    network: xhttp
+    servername: game.worldoftanks.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: game.worldoftanks.com
+      mode: auto
+
+  - name: "hamedvpns-15-ipv4"
+    type: vless
+    server: 87.120.106.95
+    port: 443
+    uuid: 24c51cc2-7613-4f48-a961-0ec39a6132c0
+    udp: true
+    tls: true
+    network: xhttp
+    servername: rss.worldoftanks.asia
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: rss.worldoftanks.asia
+      mode: auto
+
+  - name: "hamedvpns-16-ipv4"
+    type: vless
+    server: 162.216.231.214
+    port: 443
+    uuid: 24c51cc2-7613-4f48-a961-0ec39a6132c0
+    udp: true
+    tls: true
+    network: xhttp
+    servername: game.worldoftanks.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: game.worldoftanks.com
+      mode: auto
+
+  - name: "hamedvpns-7-ipv6"
+    type: vless
+    server: "2a03:90c0:162:1::360"
+    port: 443
+    uuid: 24c51cc2-7613-4f48-a961-0ec39a6132c0
+    udp: true
+    tls: true
+    network: xhttp
+    servername: rss.worldoftanks.asia
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: rss.worldoftanks.asia
+      mode: auto
+
+  - name: "hamedvpns-8-ipv6"
+    type: vless
+    server: "2a03:90c0:32:1::541"
+    port: 443
+    uuid: 24c51cc2-7613-4f48-a961-0ec39a6132c0
+    udp: true
+    tls: true
+    network: xhttp
+    servername: game.worldoftanks.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: game.worldoftanks.com
+      mode: auto
+
+  - name: "hamedvpns-17-ipv4"
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    uuid: da3ecad9-6d28-497c-8949-15556e028ca4
+    udp: true
+    tls: true
+    network: xhttp
+    servername: worldoftanks.asia
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: worldoftanks.asia
+      mode: auto
+
+  - name: "hamedvpns-18-ipv4"
+    type: vless
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    uuid: da3ecad9-6d28-497c-8949-15556e028ca4
+    udp: true
+    tls: true
+    network: xhttp
+    servername: challenge.worldoftanks.eu
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: challenge.worldoftanks.eu
+      mode: auto
+
+  - name: "hamedvpns-19-ipv4"
+    type: vless
+    server: 87.120.106.95
+    port: 443
+    uuid: da3ecad9-6d28-497c-8949-15556e028ca4
+    udp: true
+    tls: true
+    network: xhttp
+    servername: worldoftanks.asia
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: worldoftanks.asia
+      mode: auto
+
+  - name: "hamedvpns-20-ipv4"
+    type: vless
+    server: 162.216.231.214
+    port: 443
+    uuid: da3ecad9-6d28-497c-8949-15556e028ca4
+    udp: true
+    tls: true
+    network: xhttp
+    servername: challenge.worldoftanks.eu
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: challenge.worldoftanks.eu
+      mode: auto
+
+  - name: "hamedvpns-9-ipv6"
+    type: vless
+    server: "2a03:90c0:162:1::360"
+    port: 443
+    uuid: da3ecad9-6d28-497c-8949-15556e028ca4
+    udp: true
+    tls: true
+    network: xhttp
+    servername: worldoftanks.asia
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: worldoftanks.asia
+      mode: auto
+
+  - name: "hamedvpns-10-ipv6"
+    type: vless
+    server: "2a03:90c0:32:1::541"
+    port: 443
+    uuid: da3ecad9-6d28-497c-8949-15556e028ca4
+    udp: true
+    tls: true
+    network: xhttp
+    servername: challenge.worldoftanks.eu
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: challenge.worldoftanks.eu
+      mode: auto
+
+  - name: "hamedvpns-21-ipv4"
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    uuid: 27490219-85f0-48ed-849c-06b35adf2efc
+    udp: true
+    tls: true
+    network: xhttp
+    servername: samoanews.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: samoanews.com
+      mode: auto
+
+  - name: "hamedvpns-22-ipv4"
+    type: vless
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    uuid: 27490219-85f0-48ed-849c-06b35adf2efc
+    udp: true
+    tls: true
+    network: xhttp
+    servername: eslfast.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: eslfast.com
+      mode: auto
+
+  - name: "hamedvpns-23-ipv4"
+    type: vless
+    server: 87.120.106.95
+    port: 443
+    uuid: 27490219-85f0-48ed-849c-06b35adf2efc
+    udp: true
+    tls: true
+    network: xhttp
+    servername: samoanews.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: samoanews.com
+      mode: auto
+
+  - name: "hamedvpns-24-ipv4"
+    type: vless
+    server: 162.216.231.214
+    port: 443
+    uuid: 27490219-85f0-48ed-849c-06b35adf2efc
+    udp: true
+    tls: true
+    network: xhttp
+    servername: eslfast.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: eslfast.com
+      mode: auto
+
+  - name: "hamedvpns-11-ipv6"
+    type: vless
+    server: "2a03:90c0:162:1::360"
+    port: 443
+    uuid: 27490219-85f0-48ed-849c-06b35adf2efc
+    udp: true
+    tls: true
+    network: xhttp
+    servername: samoanews.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: samoanews.com
+      mode: auto
+
+  - name: "hamedvpns-12-ipv6"
+    type: vless
+    server: "2a03:90c0:32:1::541"
+    port: 443
+    uuid: 27490219-85f0-48ed-849c-06b35adf2efc
+    udp: true
+    tls: true
+    network: xhttp
+    servername: eslfast.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: eslfast.com
+      mode: auto
+
+  - name: "hamedvpns-25-ipv4"
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    uuid: 8aed5466-fd6c-4222-a161-286a556b746a
+    udp: true
+    tls: true
+    network: xhttp
+    servername: game.worldoftanks.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: game.worldoftanks.com
+      mode: auto
+
+  - name: "hamedvpns-26-ipv4"
+    type: vless
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    uuid: 8aed5466-fd6c-4222-a161-286a556b746a
+    udp: true
+    tls: true
+    network: xhttp
+    servername: liggo.love
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: liggo.love
+      mode: auto
+
+  - name: "hamedvpns-27-ipv4"
+    type: vless
+    server: 87.120.106.95
+    port: 443
+    uuid: 8aed5466-fd6c-4222-a161-286a556b746a
+    udp: true
+    tls: true
+    network: xhttp
+    servername: game.worldoftanks.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: game.worldoftanks.com
+      mode: auto
+
+  - name: "hamedvpns-28-ipv4"
+    type: vless
+    server: 162.216.231.214
+    port: 443
+    uuid: 8aed5466-fd6c-4222-a161-286a556b746a
+    udp: true
+    tls: true
+    network: xhttp
+    servername: liggo.love
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: liggo.love
+      mode: auto
+
+  - name: "hamedvpns-13-ipv6"
+    type: vless
+    server: "2a03:90c0:162:1::360"
+    port: 443
+    uuid: 8aed5466-fd6c-4222-a161-286a556b746a
+    udp: true
+    tls: true
+    network: xhttp
+    servername: game.worldoftanks.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: game.worldoftanks.com
+      mode: auto
+
+  - name: "hamedvpns-14-ipv6"
+    type: vless
+    server: "2a03:90c0:32:1::541"
+    port: 443
+    uuid: 8aed5466-fd6c-4222-a161-286a556b746a
+    udp: true
+    tls: true
+    network: xhttp
+    servername: liggo.love
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+    xhttp-opts:
+      path: "/"
+      host: liggo.love
+      mode: auto
+
+  - name: "hamedvpns-29-ipv4"
+    type: vless
+    server: hostelers-vocatives.freevideochats.org
+    port: 443
+    uuid: 4e5fb47d-b44a-410b-906e-1bda84b67e50
+    network: tcp
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: worldoftanks.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+
+  - name: "hamedvpns-30-ipv4"
+    type: vless
+    server: 176.126.122.121
+    port: 443
+    uuid: 4e5fb47d-b44a-410b-906e-1bda84b67e50
+    network: tcp
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: worldoftanks.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+
+  - name: "hamedvpns-15-ipv6"
+    type: vless
+    server: "2a03:90c0:382:1::399"
+    port: 443
+    uuid: 4e5fb47d-b44a-410b-906e-1bda84b67e50
+    network: tcp
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: worldoftanks.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+
+proxy-groups:
+  - name: "🌐 گلوبال"
+    type: select
+    proxies:
+      - "🚀 انتخاب خودکار (بهترین)"
+      - "hamedvpns-13-ipv4"
+      - "hamedvpns-14-ipv4"
+      - "hamedvpns-15-ipv4"
+      - "hamedvpns-16-ipv4"
+      - "hamedvpns-17-ipv4"
+      - "hamedvpns-18-ipv4"
+      - "hamedvpns-19-ipv4"
+      - "hamedvpns-20-ipv4"
+      - "hamedvpns-21-ipv4"
+      - "hamedvpns-22-ipv4"
+      - "hamedvpns-23-ipv4"
+      - "hamedvpns-24-ipv4"
+      - "hamedvpns-25-ipv4"
+      - "hamedvpns-26-ipv4"
+      - "hamedvpns-27-ipv4"
+      - "hamedvpns-28-ipv4"
+      - "hamedvpns-29-ipv4"
+      - "hamedvpns-30-ipv4"
+      - "hamedvpns-7-ipv6"
+      - "hamedvpns-8-ipv6"
+      - "hamedvpns-9-ipv6"
+      - "hamedvpns-10-ipv6"
+      - "hamedvpns-11-ipv6"
+      - "hamedvpns-12-ipv6"
+      - "hamedvpns-13-ipv6"
+      - "hamedvpns-14-ipv6"
+      - "hamedvpns-15-ipv6"
+
+  - name: "🚀 انتخاب خودکار (بهترین)"
+    type: url-test
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    timeout: 5000
+    max-failed-times: 2
+    tolerance: 50
+    lazy: false
+    proxies:
+      - "hamedvpns-13-ipv4"
+      - "hamedvpns-14-ipv4"
+      - "hamedvpns-15-ipv4"
+      - "hamedvpns-16-ipv4"
+      - "hamedvpns-17-ipv4"
+      - "hamedvpns-18-ipv4"
+      - "hamedvpns-19-ipv4"
+      - "hamedvpns-20-ipv4"
+      - "hamedvpns-21-ipv4"
+      - "hamedvpns-22-ipv4"
+      - "hamedvpns-23-ipv4"
+      - "hamedvpns-24-ipv4"
+      - "hamedvpns-25-ipv4"
+      - "hamedvpns-26-ipv4"
+      - "hamedvpns-27-ipv4"
+      - "hamedvpns-28-ipv4"
+      - "hamedvpns-29-ipv4"
+      - "hamedvpns-30-ipv4"
+
+rule-providers:
+  ir:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/ir.txt"
+    path: "./ruleset/ir.txt"
+    interval: 86400
+  ir-cidr:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/ircidr.txt"
+    path: "./ruleset/ir-cidr.txt"
+    interval: 86400
+  malware:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/malware.txt"
+    path: "./ruleset/malware.txt"
+    interval: 86400
+  phishing:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/phishing.txt"
+    path: "./ruleset/phishing.txt"
+    interval: 86400
+  cryptominers:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/cryptominers.txt"
+    path: "./ruleset/cryptominers.txt"
+    interval: 86400
+  ads:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/ads.txt"
+    path: "./ruleset/ads.txt"
+    interval: 86400
+
+rules:
+  - RULE-SET,ir,DIRECT
+  - RULE-SET,ir-cidr,DIRECT
+  - RULE-SET,malware,REJECT
+  - RULE-SET,phishing,REJECT
+  - RULE-SET,cryptominers,REJECT
+  - RULE-SET,ads,REJECT
+  - MATCH,🌐 گلوبال
+
+ntp:
+  enable: true
+  server: "time.apple.com"
+  port: 123
+  interval: 30

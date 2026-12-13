@@ -1,0 +1,235 @@
+mixed-port: 7890
+socks-port: 7891
+redir-port: 7892
+allow-lan: false
+ipv6: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  use-hosts: true
+  ipv6: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  default-nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+  nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+  fake-ip-filter:
+    - "*.lan"
+    - stun.*.*.*
+    - stun.*.*
+    - time.windows.com
+    - time.nist.gov
+    - time.apple.com
+    - time.asia.apple.com
+    - "*.openwrt.pool.ntp.org"
+    - pool.ntp.org
+    - ntp.ubuntu.com
+    - time1.apple.com
+    - time2.apple.com
+    - time3.apple.com
+    - time4.apple.com
+    - time5.apple.com
+    - time6.apple.com
+    - time7.apple.com
+    - time1.google.com
+    - time2.google.com
+    - time3.google.com
+    - time4.google.com
+    - api.joox.com
+    - joox.com
+    - "*.xiami.com"
+    - "*.msftconnecttest.com"
+    - "*.msftncsi.com"
+    - +.xboxlive.com
+    - "*.*.stun.playstation.net"
+    - xbox.*.*.microsoft.com
+    - "*.ipv6.microsoft.com"
+    - speedtest.cros.wr.pvp.net
+proxies:
+  - name: Kansas City via Istanbul · Domain
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: b0d9bea2-43cb-479e-9971-667b0a46280b
+    packet-encoding: xudp
+    tls: true
+    servername: rss.worldoftanks.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: rss.worldoftanks.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: Kansas City via Istanbul · IPv6
+    type: vless
+    server: 2a03:90c0:162:1::455
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: b0d9bea2-43cb-479e-9971-667b0a46280b
+    packet-encoding: xudp
+    tls: true
+    servername: rss.worldoftanks.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: rss.worldoftanks.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: Kansas City via Virginia · Domain
+    type: vless
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: b0d9bea2-43cb-479e-9971-667b0a46280b
+    packet-encoding: xudp
+    tls: true
+    servername: www.gr-cdn.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.gr-cdn.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: Kansas City via Virginia · IPv6
+    type: vless
+    server: 2a03:90c0:32:1::20
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: b0d9bea2-43cb-479e-9971-667b0a46280b
+    packet-encoding: xudp
+    tls: true
+    servername: www.gr-cdn.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.gr-cdn.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: Kansas City via Istanbul · IPv4
+    type: vless
+    server: 87.120.106.147
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: b0d9bea2-43cb-479e-9971-667b0a46280b
+    packet-encoding: xudp
+    tls: true
+    servername: rss.worldoftanks.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: rss.worldoftanks.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: Kansas City via Virginia · IPv4
+    type: vless
+    server: 5.8.93.203
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: b0d9bea2-43cb-479e-9971-667b0a46280b
+    packet-encoding: xudp
+    tls: true
+    servername: www.gr-cdn.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.gr-cdn.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: "Kansas City via Istanbul · Domain #2"
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: b0d9bea2-43cb-479e-9971-667b0a46280b
+    packet-encoding: xudp
+    tls: true
+    servername: smyk.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: smyk.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: "Kansas City via Istanbul · Domain #3"
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: b0d9bea2-43cb-479e-9971-667b0a46280b
+    packet-encoding: xudp
+    tls: true
+    servername: www.worldoftanks.eu
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.worldoftanks.eu
+      mode: auto
+    client-fingerprint: chrome
+proxy-groups:
+  - name: ⚡ Auto (fastest)
+    type: url-test
+    proxies:
+      - Kansas City via Istanbul · Domain
+      - Kansas City via Istanbul · IPv6
+      - Kansas City via Virginia · Domain
+      - Kansas City via Virginia · IPv6
+      - Kansas City via Istanbul · IPv4
+      - Kansas City via Virginia · IPv4
+      - "Kansas City via Istanbul · Domain #2"
+      - "Kansas City via Istanbul · Domain #3"
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    lazy: true
+  - name: FreeSocks
+    type: select
+    proxies:
+      - ⚡ Auto (fastest)
+      - Kansas City via Istanbul · Domain
+      - Kansas City via Istanbul · IPv6
+      - Kansas City via Virginia · Domain
+      - Kansas City via Virginia · IPv6
+      - Kansas City via Istanbul · IPv4
+      - Kansas City via Virginia · IPv4
+      - "Kansas City via Istanbul · Domain #2"
+      - "Kansas City via Istanbul · Domain #3"
+rules:
+  - MATCH,FreeSocks
